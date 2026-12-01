@@ -193,6 +193,17 @@
     return isNaN(a) || isNaN(b) ? true : a > b;
   };
 
+  // Only reverse splits (first number smaller, e.g. 1:25) and rows with no
+  // ratio yet are shown. Forward splits and stock dividends (2:1, 1.05:1)
+  // are hidden. A ratio in an unreadable format is kept, never hidden.
+  const isReverseOrBlank = ratio => {
+    const r = (ratio || '').trim();
+    if (!r) return true;
+    const [a, b] = r.split(':').map(Number);
+    if (isNaN(a) || isNaN(b)) return true;
+    return a < b;
+  };
+
   function stalenessStyle(updatedAt) {
     if (!updatedAt) return 'color:var(--muted)';
     const dt = new Date(updatedAt.replace(' UTC', 'Z').replace(' ', 'T'));
@@ -299,7 +310,7 @@
       );
       const json = await r.json();
 
-      all      = json.splits || [];
+      all      = (json.splits || []).filter(s => isReverseOrBlank(s.ratio));
       todayStr = json.today  || new Date().toISOString().split('T')[0];
 
       const upd = document.getElementById('s-updated');
