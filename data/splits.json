@@ -1,25 +1,11 @@
 {
   "splits": [
     {
-      "date_ex": "2026-12-01",
-      "name": "Commerce Bancshares",
-      "ticker": "CBSH",
-      "ratio": "1.05:1",
+      "date_ex": "2026-12-04",
+      "name": "Innoviz Technologies",
+      "ticker": "INVZ",
+      "ratio": "1:20",
       "source": "benzinga"
-    },
-    {
-      "date_ex": "2026-12-01",
-      "name": "ACNB Corporation",
-      "ticker": "ACNB",
-      "ratio": "",
-      "source": "occ"
-    },
-    {
-      "date_ex": "2026-12-01",
-      "name": "FS KKR Capital Corporation",
-      "ticker": "FSK",
-      "ratio": "",
-      "source": "occ"
     },
     {
       "date_ex": "2026-12-04",
@@ -41,13 +27,6 @@
       "ticker": "UVE",
       "ratio": "",
       "source": "occ"
-    },
-    {
-      "date_ex": "2026-12-07",
-      "name": "Innoviz Technologies",
-      "ticker": "INVZ",
-      "ratio": "1:20",
-      "source": "benzinga"
     },
     {
       "date_ex": "2026-12-07",
@@ -148,8 +127,8 @@
       "source": "occ"
     }
   ],
-  "today": "2026-12-01",
-  "updated_at": "2026-12-01 12:48 UTC",
-  "total": 21,
-  "etfs_filtered": 9
+  "today": "2026-12-02",
+  "updated_at": "2026-12-02 13:35 UTC",
+  "total": 18,
+  "etfs_filtered": 21
 }
