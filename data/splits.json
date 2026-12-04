@@ -1,11 +1,11 @@
 {
   "splits": [
     {
-      "date_ex": "2026-12-03",
-      "name": "Brookfield Wealth Solutions Ltd.",
-      "ticker": "BNT",
-      "ratio": "",
-      "source": "occ"
+      "date_ex": "2026-12-04",
+      "name": "Innoviz Technologies",
+      "ticker": "INVZ",
+      "ratio": "1:20",
+      "source": "benzinga"
     },
     {
       "date_ex": "2026-12-04",
@@ -13,6 +13,13 @@
       "ticker": "CAN",
       "ratio": "1:25",
       "source": "benzinga"
+    },
+    {
+      "date_ex": "2026-12-04",
+      "name": "Brookfield Corporation Ltd.",
+      "ticker": "BN2",
+      "ratio": "",
+      "source": "occ"
     },
     {
       "date_ex": "2026-12-04",
@@ -30,13 +37,6 @@
     },
     {
       "date_ex": "2026-12-07",
-      "name": "Innoviz Technologies",
-      "ticker": "INVZ",
-      "ratio": "1:20",
-      "source": "benzinga"
-    },
-    {
-      "date_ex": "2026-12-07",
       "name": "VisionWave Holdings",
       "ticker": "VWAV",
       "ratio": "1:200",
@@ -48,6 +48,13 @@
       "ticker": "SITM",
       "ratio": "3:1",
       "source": "benzinga"
+    },
+    {
+      "date_ex": "2026-12-07",
+      "name": "Adjusted VisionWave Holdings, Inc.",
+      "ticker": "VWAV1",
+      "ratio": "",
+      "source": "occ"
     },
     {
       "date_ex": "2026-12-07",
@@ -83,6 +90,13 @@
       "ticker": "RBCAA",
       "ratio": "",
       "source": "occ"
+    },
+    {
+      "date_ex": "2026-12-14",
+      "name": "Ocean Power Techs",
+      "ticker": "OPTT",
+      "ratio": "1:6.6",
+      "source": "benzinga"
     },
     {
       "date_ex": "2026-12-14",
@@ -135,14 +149,21 @@
     },
     {
       "date_ex": "2027-01-07",
+      "name": "Curbline Properties",
+      "ticker": "CURB",
+      "ratio": "1.017:1",
+      "source": "benzinga"
+    },
+    {
+      "date_ex": "2027-01-07",
       "name": "Cricut, Inc.",
       "ticker": "CRCT",
       "ratio": "",
       "source": "occ"
     }
   ],
-  "today": "2026-12-03",
-  "updated_at": "2026-12-03 12:26 UTC",
-  "total": 20,
-  "etfs_filtered": 23
+  "today": "2026-12-04",
+  "updated_at": "2026-12-04 12:30 UTC",
+  "total": 23,
+  "etfs_filtered": 37
 }
