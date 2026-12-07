@@ -1,41 +1,6 @@
 {
   "splits": [
     {
-      "date_ex": "2026-12-04",
-      "name": "Innoviz Technologies",
-      "ticker": "INVZ",
-      "ratio": "1:20",
-      "source": "benzinga"
-    },
-    {
-      "date_ex": "2026-12-04",
-      "name": "Canaan",
-      "ticker": "CAN",
-      "ratio": "1:25",
-      "source": "benzinga"
-    },
-    {
-      "date_ex": "2026-12-04",
-      "name": "Brookfield Corporation Ltd.",
-      "ticker": "BN2",
-      "ratio": "",
-      "source": "occ"
-    },
-    {
-      "date_ex": "2026-12-04",
-      "name": "John B. Sanfilippo & Son, Inc.",
-      "ticker": "JBSS",
-      "ratio": "",
-      "source": "occ"
-    },
-    {
-      "date_ex": "2026-12-04",
-      "name": "Universal Insurance Holdings Inc.",
-      "ticker": "UVE",
-      "ratio": "",
-      "source": "occ"
-    },
-    {
       "date_ex": "2026-12-07",
       "name": "VisionWave Holdings",
       "ticker": "VWAV",
@@ -51,15 +16,15 @@
     },
     {
       "date_ex": "2026-12-07",
-      "name": "Adjusted VisionWave Holdings, Inc.",
-      "ticker": "VWAV1",
+      "name": "International Paper Company",
+      "ticker": "IP",
       "ratio": "",
       "source": "occ"
     },
     {
       "date_ex": "2026-12-07",
-      "name": "International Paper Company",
-      "ticker": "IP",
+      "name": "Adjusted VisionWave Holdings, Inc.",
+      "ticker": "VWAV1",
       "ratio": "",
       "source": "occ"
     },
@@ -69,6 +34,13 @@
       "ticker": "RC",
       "ratio": "1:10",
       "source": "benzinga"
+    },
+    {
+      "date_ex": "2026-12-08",
+      "name": "ENI S.p.A.",
+      "ticker": "E",
+      "ratio": "",
+      "source": "occ"
     },
     {
       "date_ex": "2026-12-10",
@@ -103,6 +75,13 @@
       "name": "Avista",
       "ticker": "AVA",
       "ratio": "1.05:1",
+      "source": "benzinga"
+    },
+    {
+      "date_ex": "2026-12-15",
+      "name": "IGC Pharma",
+      "ticker": "IGC",
+      "ratio": "1:10",
       "source": "benzinga"
     },
     {
@@ -162,8 +141,8 @@
       "source": "occ"
     }
   ],
-  "today": "2026-12-04",
-  "updated_at": "2026-12-04 12:30 UTC",
-  "total": 23,
-  "etfs_filtered": 37
+  "today": "2026-12-07",
+  "updated_at": "2026-12-07 12:48 UTC",
+  "total": 20,
+  "etfs_filtered": 48
 }
