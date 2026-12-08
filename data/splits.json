@@ -1,34 +1,6 @@
 {
   "splits": [
     {
-      "date_ex": "2026-12-07",
-      "name": "VisionWave Holdings",
-      "ticker": "VWAV",
-      "ratio": "1:200",
-      "source": "benzinga"
-    },
-    {
-      "date_ex": "2026-12-07",
-      "name": "SiTime",
-      "ticker": "SITM",
-      "ratio": "3:1",
-      "source": "benzinga"
-    },
-    {
-      "date_ex": "2026-12-07",
-      "name": "International Paper Company",
-      "ticker": "IP",
-      "ratio": "",
-      "source": "occ"
-    },
-    {
-      "date_ex": "2026-12-07",
-      "name": "Adjusted VisionWave Holdings, Inc.",
-      "ticker": "VWAV1",
-      "ratio": "",
-      "source": "occ"
-    },
-    {
       "date_ex": "2026-12-08",
       "name": "Ready Capital",
       "ticker": "RC",
@@ -78,6 +50,13 @@
       "source": "benzinga"
     },
     {
+      "date_ex": "2026-12-14",
+      "name": "W.R. Berkley Corporation",
+      "ticker": "WRB",
+      "ratio": "",
+      "source": "occ"
+    },
+    {
       "date_ex": "2026-12-15",
       "name": "IGC Pharma",
       "ticker": "IGC",
@@ -97,6 +76,13 @@
       "ticker": "NAVI",
       "ratio": "1.016:1",
       "source": "benzinga"
+    },
+    {
+      "date_ex": "2026-12-18",
+      "name": "OppFi Inc.",
+      "ticker": "OPFI",
+      "ratio": "",
+      "source": "occ"
     },
     {
       "date_ex": "2026-12-18",
@@ -141,8 +127,8 @@
       "source": "occ"
     }
   ],
-  "today": "2026-12-07",
-  "updated_at": "2026-12-07 12:48 UTC",
-  "total": 20,
-  "etfs_filtered": 48
+  "today": "2026-12-08",
+  "updated_at": "2026-12-08 14:18 UTC",
+  "total": 18,
+  "etfs_filtered": 54
 }
