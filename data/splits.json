@@ -1,24 +1,31 @@
 {
   "splits": [
     {
-      "date_ex": "2026-12-08",
-      "name": "Ready Capital",
-      "ticker": "RC",
-      "ratio": "1:10",
-      "source": "benzinga"
-    },
-    {
-      "date_ex": "2026-12-08",
-      "name": "ENI S.p.A.",
-      "ticker": "E",
+      "date_ex": "2026-12-09",
+      "name": "Standard BioTools Inc.",
+      "ticker": "LAB",
       "ratio": "",
       "source": "occ"
+    },
+    {
+      "date_ex": "2026-12-10",
+      "name": "AI Financial",
+      "ticker": "AIFC",
+      "ratio": "1:40",
+      "source": "benzinga"
     },
     {
       "date_ex": "2026-12-10",
       "name": "Snap-on",
       "ticker": "SNA",
       "ratio": "1.0275:1",
+      "source": "benzinga"
+    },
+    {
+      "date_ex": "2026-12-11",
+      "name": "Cypherpunk Technologies",
+      "ticker": "CYPH",
+      "ratio": "1:10",
       "source": "benzinga"
     },
     {
@@ -127,8 +134,8 @@
       "source": "occ"
     }
   ],
-  "today": "2026-12-08",
-  "updated_at": "2026-12-08 14:18 UTC",
-  "total": 18,
-  "etfs_filtered": 54
+  "today": "2026-12-09",
+  "updated_at": "2026-12-09 13:40 UTC",
+  "total": 19,
+  "etfs_filtered": 32
 }
