@@ -1,13 +1,6 @@
 {
   "splits": [
     {
-      "date_ex": "2026-12-09",
-      "name": "Standard BioTools Inc.",
-      "ticker": "LAB",
-      "ratio": "",
-      "source": "occ"
-    },
-    {
       "date_ex": "2026-12-10",
       "name": "AI Financial",
       "ticker": "AIFC",
@@ -20,6 +13,13 @@
       "ticker": "SNA",
       "ratio": "1.0275:1",
       "source": "benzinga"
+    },
+    {
+      "date_ex": "2026-12-10",
+      "name": "Odyssey Marine Exploration, Inc.",
+      "ticker": "OMEX1",
+      "ratio": "",
+      "source": "occ"
     },
     {
       "date_ex": "2026-12-11",
@@ -41,6 +41,13 @@
       "ticker": "RBCAA",
       "ratio": "",
       "source": "occ"
+    },
+    {
+      "date_ex": "2026-12-14",
+      "name": "Diginex",
+      "ticker": "DGNX",
+      "ratio": "1:10",
+      "source": "benzinga"
     },
     {
       "date_ex": "2026-12-14",
@@ -83,6 +90,13 @@
       "ticker": "NAVI",
       "ratio": "1.016:1",
       "source": "benzinga"
+    },
+    {
+      "date_ex": "2026-12-18",
+      "name": "Vipshop Holdings Limited",
+      "ticker": "VIPS",
+      "ratio": "",
+      "source": "occ"
     },
     {
       "date_ex": "2026-12-18",
@@ -134,8 +148,8 @@
       "source": "occ"
     }
   ],
-  "today": "2026-12-09",
-  "updated_at": "2026-12-09 13:40 UTC",
-  "total": 19,
-  "etfs_filtered": 32
+  "today": "2026-12-10",
+  "updated_at": "2026-12-10 13:09 UTC",
+  "total": 21,
+  "etfs_filtered": 28
 }
