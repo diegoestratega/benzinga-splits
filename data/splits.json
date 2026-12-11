@@ -1,25 +1,11 @@
 {
   "splits": [
     {
-      "date_ex": "2026-12-10",
-      "name": "AI Financial",
-      "ticker": "AIFC",
-      "ratio": "1:40",
+      "date_ex": "2026-12-11",
+      "name": "Fulcrum Therapeutics",
+      "ticker": "FULC",
+      "ratio": "1:30",
       "source": "benzinga"
-    },
-    {
-      "date_ex": "2026-12-10",
-      "name": "Snap-on",
-      "ticker": "SNA",
-      "ratio": "1.0275:1",
-      "source": "benzinga"
-    },
-    {
-      "date_ex": "2026-12-10",
-      "name": "Odyssey Marine Exploration, Inc.",
-      "ticker": "OMEX1",
-      "ratio": "",
-      "source": "occ"
     },
     {
       "date_ex": "2026-12-11",
@@ -34,6 +20,13 @@
       "ticker": "BLNK",
       "ratio": "1:30",
       "source": "benzinga"
+    },
+    {
+      "date_ex": "2026-12-11",
+      "name": "Innventure, Inc.",
+      "ticker": "INV",
+      "ratio": "",
+      "source": "occ"
     },
     {
       "date_ex": "2026-12-11",
@@ -65,6 +58,13 @@
     },
     {
       "date_ex": "2026-12-14",
+      "name": "Adjusted Ocean Power Technologies Inc.",
+      "ticker": "OPTT1",
+      "ratio": "",
+      "source": "occ"
+    },
+    {
+      "date_ex": "2026-12-14",
       "name": "W.R. Berkley Corporation",
       "ticker": "WRB",
       "ratio": "",
@@ -90,6 +90,13 @@
       "ticker": "NAVI",
       "ratio": "1.016:1",
       "source": "benzinga"
+    },
+    {
+      "date_ex": "2026-12-18",
+      "name": "Hafnia Limited",
+      "ticker": "HAFN",
+      "ratio": "",
+      "source": "occ"
     },
     {
       "date_ex": "2026-12-18",
@@ -146,10 +153,17 @@
       "ticker": "CRCT",
       "ratio": "",
       "source": "occ"
+    },
+    {
+      "date_ex": "2027-02-01",
+      "name": "Edison International",
+      "ticker": "EIX",
+      "ratio": "1.093:1",
+      "source": "benzinga"
     }
   ],
-  "today": "2026-12-10",
-  "updated_at": "2026-12-10 13:09 UTC",
-  "total": 21,
-  "etfs_filtered": 28
+  "today": "2026-12-11",
+  "updated_at": "2026-12-11 13:35 UTC",
+  "total": 23,
+  "etfs_filtered": 22
 }
