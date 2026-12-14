@@ -1,41 +1,6 @@
 {
   "splits": [
     {
-      "date_ex": "2026-12-11",
-      "name": "Fulcrum Therapeutics",
-      "ticker": "FULC",
-      "ratio": "1:30",
-      "source": "benzinga"
-    },
-    {
-      "date_ex": "2026-12-11",
-      "name": "Cypherpunk Technologies",
-      "ticker": "CYPH",
-      "ratio": "1:10",
-      "source": "benzinga"
-    },
-    {
-      "date_ex": "2026-12-11",
-      "name": "Blink Charging",
-      "ticker": "BLNK",
-      "ratio": "1:30",
-      "source": "benzinga"
-    },
-    {
-      "date_ex": "2026-12-11",
-      "name": "Innventure, Inc.",
-      "ticker": "INV",
-      "ratio": "",
-      "source": "occ"
-    },
-    {
-      "date_ex": "2026-12-11",
-      "name": "Republic Bancorp, Inc.",
-      "ticker": "RBCAA",
-      "ratio": "",
-      "source": "occ"
-    },
-    {
       "date_ex": "2026-12-14",
       "name": "Diginex",
       "ticker": "DGNX",
@@ -72,6 +37,13 @@
     },
     {
       "date_ex": "2026-12-15",
+      "name": "Fulcrum Therapeutics",
+      "ticker": "FULC",
+      "ratio": "1:30",
+      "source": "benzinga"
+    },
+    {
+      "date_ex": "2026-12-15",
       "name": "IGC Pharma",
       "ticker": "IGC",
       "ratio": "1:10",
@@ -90,6 +62,20 @@
       "ticker": "NAVI",
       "ratio": "1.016:1",
       "source": "benzinga"
+    },
+    {
+      "date_ex": "2026-12-18",
+      "name": "PACCAR Inc.",
+      "ticker": "PCAR",
+      "ratio": "",
+      "source": "occ"
+    },
+    {
+      "date_ex": "2026-12-18",
+      "name": "SOLV Energy, Inc.",
+      "ticker": "MWH",
+      "ratio": "",
+      "source": "occ"
     },
     {
       "date_ex": "2026-12-18",
@@ -118,6 +104,20 @@
       "ticker": "MAIN",
       "ratio": "",
       "source": "occ"
+    },
+    {
+      "date_ex": "2026-12-21",
+      "name": "Lamar Advertising Company",
+      "ticker": "LAMR",
+      "ratio": "",
+      "source": "occ"
+    },
+    {
+      "date_ex": "2026-12-22",
+      "name": "IREN",
+      "ticker": "IREN",
+      "ratio": "1:30",
+      "source": "benzinga"
     },
     {
       "date_ex": "2026-12-31",
@@ -162,8 +162,8 @@
       "source": "benzinga"
     }
   ],
-  "today": "2026-12-11",
-  "updated_at": "2026-12-11 13:35 UTC",
+  "today": "2026-12-14",
+  "updated_at": "2026-12-14 12:33 UTC",
   "total": 23,
-  "etfs_filtered": 22
+  "etfs_filtered": 17
 }
