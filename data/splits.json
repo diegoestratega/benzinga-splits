@@ -1,41 +1,6 @@
 {
   "splits": [
     {
-      "date_ex": "2026-12-14",
-      "name": "Diginex",
-      "ticker": "DGNX",
-      "ratio": "1:10",
-      "source": "benzinga"
-    },
-    {
-      "date_ex": "2026-12-14",
-      "name": "Ocean Power Techs",
-      "ticker": "OPTT",
-      "ratio": "1:6.6",
-      "source": "benzinga"
-    },
-    {
-      "date_ex": "2026-12-14",
-      "name": "Avista",
-      "ticker": "AVA",
-      "ratio": "1.05:1",
-      "source": "benzinga"
-    },
-    {
-      "date_ex": "2026-12-14",
-      "name": "Adjusted Ocean Power Technologies Inc.",
-      "ticker": "OPTT1",
-      "ratio": "",
-      "source": "occ"
-    },
-    {
-      "date_ex": "2026-12-14",
-      "name": "W.R. Berkley Corporation",
-      "ticker": "WRB",
-      "ratio": "",
-      "source": "occ"
-    },
-    {
       "date_ex": "2026-12-15",
       "name": "Fulcrum Therapeutics",
       "ticker": "FULC",
@@ -55,6 +20,13 @@
       "ticker": "SSNC",
       "ratio": "1.03:1",
       "source": "benzinga"
+    },
+    {
+      "date_ex": "2026-12-15",
+      "name": "Accendra Health, Inc.",
+      "ticker": "ACCH",
+      "ratio": "",
+      "source": "occ"
     },
     {
       "date_ex": "2026-12-18",
@@ -162,8 +134,8 @@
       "source": "benzinga"
     }
   ],
-  "today": "2026-12-14",
-  "updated_at": "2026-12-14 12:33 UTC",
-  "total": 23,
-  "etfs_filtered": 17
+  "today": "2026-12-15",
+  "updated_at": "2026-12-15 13:33 UTC",
+  "total": 19,
+  "etfs_filtered": 44
 }
