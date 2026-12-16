@@ -1,34 +1,6 @@
 {
   "splits": [
     {
-      "date_ex": "2026-12-15",
-      "name": "Fulcrum Therapeutics",
-      "ticker": "FULC",
-      "ratio": "1:30",
-      "source": "benzinga"
-    },
-    {
-      "date_ex": "2026-12-15",
-      "name": "IGC Pharma",
-      "ticker": "IGC",
-      "ratio": "1:10",
-      "source": "benzinga"
-    },
-    {
-      "date_ex": "2026-12-15",
-      "name": "SS&amp;C Technologies Hldgs",
-      "ticker": "SSNC",
-      "ratio": "1.03:1",
-      "source": "benzinga"
-    },
-    {
-      "date_ex": "2026-12-15",
-      "name": "Accendra Health, Inc.",
-      "ticker": "ACCH",
-      "ratio": "",
-      "source": "occ"
-    },
-    {
       "date_ex": "2026-12-18",
       "name": "Navient Holdings",
       "ticker": "NAVI",
@@ -127,6 +99,13 @@
       "source": "occ"
     },
     {
+      "date_ex": "2027-01-15",
+      "name": "Safehold",
+      "ticker": "SAFE",
+      "ratio": "1.0018:1",
+      "source": "benzinga"
+    },
+    {
       "date_ex": "2027-02-01",
       "name": "Edison International",
       "ticker": "EIX",
@@ -134,8 +113,8 @@
       "source": "benzinga"
     }
   ],
-  "today": "2026-12-15",
-  "updated_at": "2026-12-15 13:33 UTC",
-  "total": 19,
-  "etfs_filtered": 44
+  "today": "2026-12-16",
+  "updated_at": "2026-12-16 12:27 UTC",
+  "total": 16,
+  "etfs_filtered": 3
 }
