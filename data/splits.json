@@ -99,6 +99,13 @@
       "source": "benzinga"
     },
     {
+      "date_ex": "2027-01-04",
+      "name": "Flex Ltd.",
+      "ticker": "FLEX",
+      "ratio": "",
+      "source": "occ"
+    },
+    {
       "date_ex": "2027-01-05",
       "name": "Spire",
       "ticker": "SR",
@@ -142,7 +149,7 @@
     }
   ],
   "today": "2026-12-17",
-  "updated_at": "2026-12-17 12:44 UTC",
-  "total": 20,
+  "updated_at": "2026-12-17 21:57 UTC",
+  "total": 21,
   "etfs_filtered": 5
 }
