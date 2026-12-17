@@ -64,6 +64,27 @@
       "source": "benzinga"
     },
     {
+      "date_ex": "2026-12-28",
+      "name": "iRadimed Corporation",
+      "ticker": "IRMD",
+      "ratio": "",
+      "source": "occ"
+    },
+    {
+      "date_ex": "2026-12-30",
+      "name": "Adjusted SITE Centers Corporation",
+      "ticker": "SITC1",
+      "ratio": "",
+      "source": "occ"
+    },
+    {
+      "date_ex": "2026-12-30",
+      "name": "SITE Centers Corporation",
+      "ticker": "SITC",
+      "ratio": "",
+      "source": "occ"
+    },
+    {
       "date_ex": "2026-12-31",
       "name": "Simon Property Group",
       "ticker": "SPG",
@@ -106,6 +127,13 @@
       "source": "benzinga"
     },
     {
+      "date_ex": "2027-01-20",
+      "name": "iQIYI",
+      "ticker": "IQ",
+      "ratio": "1:20",
+      "source": "benzinga"
+    },
+    {
       "date_ex": "2027-02-01",
       "name": "Edison International",
       "ticker": "EIX",
@@ -113,8 +141,8 @@
       "source": "benzinga"
     }
   ],
-  "today": "2026-12-16",
-  "updated_at": "2026-12-16 12:27 UTC",
-  "total": 16,
-  "etfs_filtered": 3
+  "today": "2026-12-17",
+  "updated_at": "2026-12-17 12:44 UTC",
+  "total": 20,
+  "etfs_filtered": 5
 }
