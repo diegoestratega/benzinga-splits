@@ -1,55 +1,6 @@
 {
   "splits": [
     {
-      "date_ex": "2026-12-18",
-      "name": "Navient Holdings",
-      "ticker": "NAVI",
-      "ratio": "1.016:1",
-      "source": "benzinga"
-    },
-    {
-      "date_ex": "2026-12-18",
-      "name": "PACCAR Inc.",
-      "ticker": "PCAR",
-      "ratio": "",
-      "source": "occ"
-    },
-    {
-      "date_ex": "2026-12-18",
-      "name": "SOLV Energy, Inc.",
-      "ticker": "MWH",
-      "ratio": "",
-      "source": "occ"
-    },
-    {
-      "date_ex": "2026-12-18",
-      "name": "Hafnia Limited",
-      "ticker": "HAFN",
-      "ratio": "",
-      "source": "occ"
-    },
-    {
-      "date_ex": "2026-12-18",
-      "name": "Vipshop Holdings Limited",
-      "ticker": "VIPS",
-      "ratio": "",
-      "source": "occ"
-    },
-    {
-      "date_ex": "2026-12-18",
-      "name": "OppFi Inc.",
-      "ticker": "OPFI",
-      "ratio": "",
-      "source": "occ"
-    },
-    {
-      "date_ex": "2026-12-18",
-      "name": "Main Street Capital Corporation",
-      "ticker": "MAIN",
-      "ratio": "",
-      "source": "occ"
-    },
-    {
       "date_ex": "2026-12-21",
       "name": "Lamar Advertising Company",
       "ticker": "LAMR",
@@ -64,11 +15,25 @@
       "source": "benzinga"
     },
     {
+      "date_ex": "2026-12-23",
+      "name": "Fold Holdings",
+      "ticker": "FLD",
+      "ratio": "1:25",
+      "source": "benzinga"
+    },
+    {
       "date_ex": "2026-12-28",
       "name": "iRadimed Corporation",
       "ticker": "IRMD",
       "ratio": "",
       "source": "occ"
+    },
+    {
+      "date_ex": "2026-12-29",
+      "name": "Werewolf Therapeutics",
+      "ticker": "HOWL",
+      "ratio": "1:16",
+      "source": "benzinga"
     },
     {
       "date_ex": "2026-12-30",
@@ -148,8 +113,8 @@
       "source": "benzinga"
     }
   ],
-  "today": "2026-12-18",
-  "updated_at": "2026-12-18 13:22 UTC",
-  "total": 21,
+  "today": "2026-12-21",
+  "updated_at": "2026-12-21 12:44 UTC",
+  "total": 16,
   "etfs_filtered": 12
 }
