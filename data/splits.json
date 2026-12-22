@@ -1,13 +1,6 @@
 {
   "splits": [
     {
-      "date_ex": "2026-12-21",
-      "name": "Lamar Advertising Company",
-      "ticker": "LAMR",
-      "ratio": "",
-      "source": "occ"
-    },
-    {
       "date_ex": "2026-12-22",
       "name": "IREN",
       "ticker": "IREN",
@@ -20,6 +13,13 @@
       "ticker": "FLD",
       "ratio": "1:25",
       "source": "benzinga"
+    },
+    {
+      "date_ex": "2026-12-28",
+      "name": "Telecom Argentina S.A.",
+      "ticker": "TEO",
+      "ratio": "",
+      "source": "occ"
     },
     {
       "date_ex": "2026-12-28",
@@ -57,11 +57,32 @@
       "source": "benzinga"
     },
     {
+      "date_ex": "2026-12-31",
+      "name": "Host Hotels & Resorts, Inc.",
+      "ticker": "HST",
+      "ratio": "",
+      "source": "occ"
+    },
+    {
+      "date_ex": "2026-12-31",
+      "name": "Bain Capital Specialty Finance Inc.",
+      "ticker": "BCSF",
+      "ratio": "",
+      "source": "occ"
+    },
+    {
       "date_ex": "2027-01-04",
       "name": "PPL",
       "ticker": "PPL",
       "ratio": "1.0285:1",
       "source": "benzinga"
+    },
+    {
+      "date_ex": "2027-01-04",
+      "name": "KBR, Inc.",
+      "ticker": "KBR",
+      "ratio": "",
+      "source": "occ"
     },
     {
       "date_ex": "2027-01-04",
@@ -113,8 +134,8 @@
       "source": "benzinga"
     }
   ],
-  "today": "2026-12-21",
-  "updated_at": "2026-12-21 12:47 UTC",
-  "total": 16,
-  "etfs_filtered": 12
+  "today": "2026-12-22",
+  "updated_at": "2026-12-22 12:23 UTC",
+  "total": 19,
+  "etfs_filtered": 6
 }
