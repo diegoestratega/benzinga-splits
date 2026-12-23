@@ -1,17 +1,24 @@
 {
   "splits": [
     {
-      "date_ex": "2026-12-22",
-      "name": "IREN",
-      "ticker": "IREN",
-      "ratio": "1:30",
-      "source": "benzinga"
-    },
-    {
       "date_ex": "2026-12-23",
       "name": "Fold Holdings",
       "ticker": "FLD",
       "ratio": "1:25",
+      "source": "benzinga"
+    },
+    {
+      "date_ex": "2026-12-23",
+      "name": "Caesarstone Ltd.",
+      "ticker": "CSTE",
+      "ratio": "",
+      "source": "occ"
+    },
+    {
+      "date_ex": "2026-12-28",
+      "name": "Enlivex",
+      "ticker": "ENLV",
+      "ratio": "1:5",
       "source": "benzinga"
     },
     {
@@ -27,6 +34,20 @@
       "ticker": "IRMD",
       "ratio": "",
       "source": "occ"
+    },
+    {
+      "date_ex": "2026-12-29",
+      "name": "Faraday Future",
+      "ticker": "FFAI",
+      "ratio": "1:80",
+      "source": "benzinga"
+    },
+    {
+      "date_ex": "2026-12-29",
+      "name": "SES AI",
+      "ticker": "SES",
+      "ratio": "1:20",
+      "source": "benzinga"
     },
     {
       "date_ex": "2026-12-29",
@@ -134,8 +155,8 @@
       "source": "benzinga"
     }
   ],
-  "today": "2026-12-22",
-  "updated_at": "2026-12-22 12:23 UTC",
-  "total": 19,
-  "etfs_filtered": 6
+  "today": "2026-12-23",
+  "updated_at": "2026-12-23 12:34 UTC",
+  "total": 22,
+  "etfs_filtered": 10
 }
