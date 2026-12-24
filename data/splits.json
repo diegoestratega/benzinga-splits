@@ -1,18 +1,25 @@
 {
   "splits": [
     {
-      "date_ex": "2026-12-23",
-      "name": "Fold Holdings",
-      "ticker": "FLD",
-      "ratio": "1:25",
-      "source": "benzinga"
-    },
-    {
-      "date_ex": "2026-12-23",
-      "name": "Caesarstone Ltd.",
-      "ticker": "CSTE",
+      "date_ex": "2026-12-24",
+      "name": "Bragg Gaming Group Inc.",
+      "ticker": "BRAG",
       "ratio": "",
       "source": "occ"
+    },
+    {
+      "date_ex": "2026-12-24",
+      "name": "Brookfield Renewable Corporation",
+      "ticker": "BEPC",
+      "ratio": "",
+      "source": "occ"
+    },
+    {
+      "date_ex": "2026-12-28",
+      "name": "Vistagen Therapeutics",
+      "ticker": "VTGN",
+      "ratio": "1:30",
+      "source": "benzinga"
     },
     {
       "date_ex": "2026-12-28",
@@ -20,6 +27,13 @@
       "ticker": "ENLV",
       "ratio": "1:5",
       "source": "benzinga"
+    },
+    {
+      "date_ex": "2026-12-28",
+      "name": "Adjusted Enlivex Ltd.",
+      "ticker": "ENLV1",
+      "ratio": "",
+      "source": "occ"
     },
     {
       "date_ex": "2026-12-28",
@@ -100,6 +114,27 @@
     },
     {
       "date_ex": "2027-01-04",
+      "name": "NorthEast Community Bancorp, Inc.",
+      "ticker": "NECB",
+      "ratio": "",
+      "source": "occ"
+    },
+    {
+      "date_ex": "2027-01-04",
+      "name": "American Coastal Insurance Corporation",
+      "ticker": "ACIC",
+      "ratio": "",
+      "source": "occ"
+    },
+    {
+      "date_ex": "2027-01-04",
+      "name": "Old Republic International Corporation",
+      "ticker": "ORI",
+      "ratio": "",
+      "source": "occ"
+    },
+    {
+      "date_ex": "2027-01-04",
       "name": "KBR, Inc.",
       "ticker": "KBR",
       "ratio": "",
@@ -155,8 +190,8 @@
       "source": "benzinga"
     }
   ],
-  "today": "2026-12-23",
-  "updated_at": "2026-12-23 12:34 UTC",
-  "total": 22,
-  "etfs_filtered": 10
+  "today": "2026-12-24",
+  "updated_at": "2026-12-24 12:31 UTC",
+  "total": 27,
+  "etfs_filtered": 1
 }
