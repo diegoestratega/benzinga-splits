@@ -1,20 +1,6 @@
 {
   "splits": [
     {
-      "date_ex": "2026-12-24",
-      "name": "Bragg Gaming Group Inc.",
-      "ticker": "BRAG",
-      "ratio": "",
-      "source": "occ"
-    },
-    {
-      "date_ex": "2026-12-24",
-      "name": "Brookfield Renewable Corporation",
-      "ticker": "BEPC",
-      "ratio": "",
-      "source": "occ"
-    },
-    {
       "date_ex": "2026-12-28",
       "name": "Vistagen Therapeutics",
       "ticker": "VTGN",
@@ -27,6 +13,13 @@
       "ticker": "ENLV",
       "ratio": "1:5",
       "source": "benzinga"
+    },
+    {
+      "date_ex": "2026-12-28",
+      "name": "Brookfield Renewable Partners Inc.",
+      "ticker": "BEP1",
+      "ratio": "",
+      "source": "occ"
     },
     {
       "date_ex": "2026-12-28",
@@ -69,6 +62,13 @@
       "ticker": "HOWL",
       "ratio": "1:16",
       "source": "benzinga"
+    },
+    {
+      "date_ex": "2026-12-29",
+      "name": "Adjusted Faraday Future Intelligent Electric Inc.",
+      "ticker": "FFAI1",
+      "ratio": "",
+      "source": "occ"
     },
     {
       "date_ex": "2026-12-30",
@@ -190,8 +190,8 @@
       "source": "benzinga"
     }
   ],
-  "today": "2026-12-24",
-  "updated_at": "2026-12-24 12:31 UTC",
+  "today": "2026-12-27",
+  "updated_at": "2026-12-28 01:54 UTC",
   "total": 27,
-  "etfs_filtered": 1
+  "etfs_filtered": 11
 }
