@@ -1,48 +1,6 @@
 {
   "splits": [
     {
-      "date_ex": "2026-12-28",
-      "name": "Vistagen Therapeutics",
-      "ticker": "VTGN",
-      "ratio": "1:30",
-      "source": "benzinga"
-    },
-    {
-      "date_ex": "2026-12-28",
-      "name": "Enlivex",
-      "ticker": "ENLV",
-      "ratio": "1:5",
-      "source": "benzinga"
-    },
-    {
-      "date_ex": "2026-12-28",
-      "name": "Brookfield Renewable Partners Inc.",
-      "ticker": "BEP1",
-      "ratio": "",
-      "source": "occ"
-    },
-    {
-      "date_ex": "2026-12-28",
-      "name": "Adjusted Enlivex Ltd.",
-      "ticker": "ENLV1",
-      "ratio": "",
-      "source": "occ"
-    },
-    {
-      "date_ex": "2026-12-28",
-      "name": "Telecom Argentina S.A.",
-      "ticker": "TEO",
-      "ratio": "",
-      "source": "occ"
-    },
-    {
-      "date_ex": "2026-12-28",
-      "name": "iRadimed Corporation",
-      "ticker": "IRMD",
-      "ratio": "",
-      "source": "occ"
-    },
-    {
       "date_ex": "2026-12-29",
       "name": "Faraday Future",
       "ticker": "FFAI",
@@ -104,6 +62,13 @@
       "ticker": "BCSF",
       "ratio": "",
       "source": "occ"
+    },
+    {
+      "date_ex": "2027-01-04",
+      "name": "Redwood Trust",
+      "ticker": "RWT",
+      "ratio": "1:5",
+      "source": "benzinga"
     },
     {
       "date_ex": "2027-01-04",
@@ -169,6 +134,13 @@
       "source": "occ"
     },
     {
+      "date_ex": "2027-01-08",
+      "name": "Chegg",
+      "ticker": "CHGG",
+      "ratio": "1:10",
+      "source": "benzinga"
+    },
+    {
       "date_ex": "2027-01-15",
       "name": "Safehold",
       "ticker": "SAFE",
@@ -190,8 +162,8 @@
       "source": "benzinga"
     }
   ],
-  "today": "2026-12-28",
-  "updated_at": "2026-12-28 12:25 UTC",
-  "total": 27,
-  "etfs_filtered": 14
+  "today": "2026-12-29",
+  "updated_at": "2026-12-29 12:21 UTC",
+  "total": 23,
+  "etfs_filtered": 15
 }
