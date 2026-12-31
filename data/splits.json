@@ -1,20 +1,6 @@
 {
   "splits": [
     {
-      "date_ex": "2026-12-30",
-      "name": "Adjusted SITE Centers Corporation",
-      "ticker": "SITC1",
-      "ratio": "",
-      "source": "occ"
-    },
-    {
-      "date_ex": "2026-12-30",
-      "name": "SITE Centers Corporation",
-      "ticker": "SITC",
-      "ratio": "",
-      "source": "occ"
-    },
-    {
       "date_ex": "2026-12-31",
       "name": "Simon Property Group",
       "ticker": "SPG",
@@ -48,6 +34,13 @@
       "ticker": "PPL",
       "ratio": "1.0285:1",
       "source": "benzinga"
+    },
+    {
+      "date_ex": "2027-01-04",
+      "name": "DocGo Inc.",
+      "ticker": "DCGO",
+      "ratio": "",
+      "source": "occ"
     },
     {
       "date_ex": "2027-01-04",
@@ -134,8 +127,8 @@
       "source": "benzinga"
     }
   ],
-  "today": "2026-12-30",
-  "updated_at": "2026-12-30 12:27 UTC",
-  "total": 19,
-  "etfs_filtered": 21
+  "today": "2026-12-31",
+  "updated_at": "2026-12-31 12:51 UTC",
+  "total": 18,
+  "etfs_filtered": 2
 }
